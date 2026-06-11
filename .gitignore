@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Salidas generadas por la demo
+tests/demo_output.png
+shots/
+
+# Sistema / editores
+.DS_Store
+.idea/
+.vscode/
